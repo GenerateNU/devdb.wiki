@@ -1,5 +1,3 @@
-# Development
-
 ## Setup
 
 1. [Install bun](https://bun.sh/docs/installation)
