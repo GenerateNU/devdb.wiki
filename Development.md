@@ -7,6 +7,9 @@
 > 1. Add `AWS_MASTER_USERNAME` and `AWS_MASTER_PASSWORD` environment variables
 > 2. Add `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, and `AWS_SESSION_TOKEN` environment variables.
 
+## Sequence Diagram
+![image](https://github.com/GenerateNU/routes/assets/74106957/0b45cc4f-6375-457e-9e3b-7fef1051227c)
+
 ## Timeline
 
 ### Proof of Concept
