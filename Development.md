@@ -8,7 +8,7 @@
 > 2. Add `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, and `AWS_SESSION_TOKEN` environment variables.
 
 ## Sequence Diagram
-![image](https://github.com/GenerateNU/routes/assets/74106957/0b45cc4f-6375-457e-9e3b-7fef1051227c)
+![Untitled](https://github.com/GenerateNU/routes/assets/74106957/2d29c79d-b641-4c15-93fe-8969ed75f3f0)
 
 ## Timeline
 
