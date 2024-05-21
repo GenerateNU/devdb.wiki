@@ -6,6 +6,7 @@
 3. Create IAM roles with `AmazonRDSFullAccess` and `DatabaseAdministrator` permissions
 > 1. Add `AWS_MASTER_USERNAME` and `AWS_MASTER_PASSWORD` environment variables
 > 2. Add `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, and `AWS_SESSION_TOKEN` environment variables.
+4. Change the [Inbound Rules to this](https://stackoverflow.com/questions/75124562/prisma-db-cant-connect-to-aws-rds)
 
 ## Sequence Diagram
 ![Untitled](https://github.com/GenerateNU/routes/assets/74106957/2d29c79d-b641-4c15-93fe-8969ed75f3f0)
